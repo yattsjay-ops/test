@@ -1745,3 +1745,231 @@ header p,
 .main-content #categoryList {
     display: none !important;
 }
+
+/* =========================================
+   32. OPTIMASI TAMPILAN HANDPHONE
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* SIDEBAR LEBIH RINGKAS */
+    .sidebar {
+        width: 62px;
+        min-width: 62px;
+        padding: 12px 4px;
+    }
+
+    .sidebar-logo {
+        font-size: 10px;
+        letter-spacing: 0;
+    }
+
+    .sidebar-label {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .sidebar-item {
+        padding: 8px 2px;
+        gap: 4px;
+    }
+
+    .sidebar-item span {
+        font-size: 17px;
+    }
+
+    .sidebar-icon {
+        width: 23px;
+        height: 23px;
+        min-width: 23px;
+    }
+
+    /* KONTEN UTAMA TIDAK TERLALU MELEBAR */
+    .main-content {
+        width: calc(100% - 62px);
+        margin-left: 62px;
+        padding: 14px 12px 28px;
+        align-items: center;
+    }
+
+    .main-header,
+    .search-container,
+    #vocabularySection,
+    .anime-recommendation {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    /* GAMBAR HEADER */
+    .header-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        margin-bottom: 18px;
+    }
+
+    /* JUDUL */
+    header h1,
+    .main-header h1 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    header p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* PENCARIAN */
+    #searchInput {
+        padding: 11px 13px;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /* FOLDER */
+    .main-content #categoryList {
+        width: 100% !important;
+        max-width: 480px !important;
+        gap: 8px !important;
+    }
+
+    .main-content #categoryList > .category-card {
+        min-height: 78px !important;
+        padding: 9px !important;
+        gap: 10px !important;
+    }
+
+    .main-content #categoryList .category-image {
+        width: 62px !important;
+        min-width: 62px !important;
+        height: 52px !important;
+    }
+
+    .main-content #categoryList .category-content h3 {
+        font-size: 18px !important;
+    }
+
+    .main-content #categoryList .category-content p {
+        font-size: 11px !important;
+        line-height: 1.4;
+    }
+
+    /* PAPAN KOSAKATA */
+    .main-content #vocabularyList {
+        width: 100% !important;
+        max-width: 480px !important;
+        padding: 10px !important;
+        border-width: 4px !important;
+    }
+
+    .main-content #vocabularyList .vocabulary-card {
+        padding: 15px 10px !important;
+    }
+
+    .main-content #vocabularyList .vocabulary-card h3 {
+        font-size: 24px !important;
+    }
+
+    .main-content #vocabularyList .vocabulary-card p {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+    }
+
+    /* TABEL JIKAN */
+    .jikan-grid,
+    .jikan-period-grid {
+        width: 100%;
+        max-width: 480px;
+        gap: 14px;
+    }
+
+    .jikan-table-container {
+        padding: 10px;
+    }
+
+    /* BUNPOU */
+    .bunpou-container,
+    .quiz-container {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    /* REKOMENDASI ANIME: SUSUNAN VERTIKAL */
+    .anime-recommendation {
+        margin: 28px auto 40px;
+        padding: 0;
+    }
+
+    .anime-item {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 13px;
+    }
+
+    .anime-number {
+        justify-content: flex-start;
+        font-size: 22px;
+    }
+
+    .anime-poster {
+        width: 100%;
+        max-width: 220px;
+        min-height: 0;
+        aspect-ratio: 2 / 3;
+        margin: 0 auto;
+    }
+
+    .anime-poster img {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: contain;
+    }
+
+    .anime-info {
+        padding: 5px 0;
+    }
+
+    .anime-info h3 {
+        font-size: 18px;
+    }
+
+    .anime-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    /* SIDEBAR SAAT DITUTUP */
+    .app-layout.sidebar-collapsed .sidebar {
+        width: 42px;
+        min-width: 42px;
+    }
+
+    .app-layout.sidebar-collapsed .main-content {
+        width: calc(100% - 42px);
+        margin-left: 42px;
+    }
+}
+
+/* HP DENGAN LAYAR SANGAT KECIL */
+@media (max-width: 380px) {
+    .main-content {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    .main-content #vocabularyList {
+        grid-template-columns: 1fr !important;
+    }
+
+    .header-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .whiteboard-sentence {
+        font-size: 20px;
+    }
+}
